@@ -1,0 +1,70 @@
+{
+	"name": "@reloadapp/n8n-nodes-deepsearch",
+	"version": "0.1.0",
+	"description": "DeepSearch for n8n: look up people, companies, vehicles and addresses, reverse-search images and run sourced web research from your workflows and AI agents.",
+	"license": "MIT",
+	"homepage": "https://deepsearch.app/api/docs",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"deepsearch",
+		"people search",
+		"company research",
+		"vin lookup",
+		"web research"
+	],
+	"author": {
+		"name": "DeepSearch",
+		"email": "support@deepsearch.app",
+		"url": "https://deepsearch.app"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Reload-Apps/n8n-nodes-deepsearch.git"
+	},
+	"bugs": {
+		"url": "https://github.com/Reload-Apps/n8n-nodes-deepsearch/issues",
+		"email": "support@deepsearch.app"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"test": "npm run build && node --test test/*.test.mjs"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	},
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/DeepSearchApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/DeepSearch/DeepSearch.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

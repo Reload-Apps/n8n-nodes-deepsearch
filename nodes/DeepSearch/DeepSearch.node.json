@@ -1,0 +1,18 @@
+{
+	"node": "@reloadapp/n8n-nodes-deepsearch.deepSearch",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Reload-Apps/n8n-nodes-deepsearch?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Reload-Apps/n8n-nodes-deepsearch?tab=readme-ov-file"
+			}
+		]
+	}
+}
